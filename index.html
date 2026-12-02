@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>alx-system-vagrant</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>alx-system-vagrant</h1>
+<p class="desc">This is my first repository as a full-stack engineer</p>
+
+<article><h1>ALX System Engineering: Vagrant &amp; Virtualization Foundations</h1>
+<p>Automated provisioning, virtual machine configuration, and Linux system engineering workspace for ALX Software Engineering system administration projects.</p>
+<div class="highlight highlight-source-mermaid"><pre class="notranslate"><span class="pl-k">graph</span> <span class="pl-c1">TD</span>
+    <span class="pl-ent">Host</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>Host Operating System<span class="pl-pds"><span class="pl-sg">]</span></span></span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Vagrant</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>Vagrant Orchestration Engine<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">Vagrant</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">VM</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>Ubuntu LTS Virtual Machine: VirtualBox<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">VM</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">SSH</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>Secure Shell Environment<span class="pl-pds"><span class="pl-sg">]</span></span></span>
+    <span class="pl-ent">VM</span> <span class="pl-k">--&gt;</span> <span class="pl-ent">Bash</span><span class="pl-s"><span class="pl-pds"><span class="pl-sg">[</span></span>Shell Scripting &amp; Kernel Syscall Workflows<span class="pl-pds"><span class="pl-sg">]</span></span></span></pre></div>
+<h2>Overview</h2>
+<p>This repository documents the foundational systems engineering virtualization environment used throughout the ALX Software Engineering program. It establishes a reproducible Ubuntu Linux virtual machine via Vagrant to ensure consistent POSIX compliance, kernel compatibility, and isolated execution for low-level systems programming in C and Bash.</p>
+<h3>Key Deliverables</h3>
+<ul>
+<li><strong><code class="notranslate">0x00-vagrant/</code></strong>: Vagrantfile configuration and Ubuntu 20.04/22.04 LTS initialization.</li>
+<li><strong>SSH Connectivity</strong>: Automated key pair generation and port forwarding for terminal access.</li>
+<li><strong>POSIX Standardization</strong>: Standard environment configuration for compiling with <code class="notranslate">gcc -Wall -Werror -Wextra -pedantic -std=gnu89</code>.</li>
+</ul>
+<h2>Usage</h2>
+<div class="highlight highlight-source-shell"><pre class="notranslate"><span class="pl-c"><span class="pl-c">#</span> Provision virtual machine</span>
+vagrant up
+
+<span class="pl-c"><span class="pl-c">#</span> Access VM terminal</span>
+vagrant ssh</pre></div></article>
+<footer><a href="https://github.com/ZiadtahaM/alx-system-vagrant">View on GitHub</a></footer>
+</main></body></html>
